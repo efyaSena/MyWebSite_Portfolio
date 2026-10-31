@@ -22,6 +22,7 @@ function App() {
     const applyTheme = (theme: 'dark' | 'light') => {
       const isDark = theme === 'dark';
       document.body.classList.toggle('dark-mode', isDark);
+      document.body.classList.toggle('light-mode', !isDark);
 
       if (themeToggle) {
         themeToggle.setAttribute(
@@ -87,7 +88,7 @@ function App() {
     };
 
     const savedTheme = localStorage.getItem('theme');
-    applyTheme(savedTheme === 'dark' ? 'dark' : 'light');
+    applyTheme(savedTheme === 'light' ? 'light' : 'dark');
 
     menuBtn?.addEventListener('click', toggleMenu);
     themeToggle?.addEventListener('click', toggleTheme);
@@ -193,17 +194,44 @@ function App() {
         </nav>
       </header>
 
-      <section id="hero" className="hero">
-        <div className="hero-content">
-          <div className="hero-text">
-            <h2>Hello there 👋🏼!</h2>
-            <h3>Welcome to my own little corner of the web 🌍.</h3>
-            <p className="tagline">
-              “Code that solves problems, one product at a time.”
-            </p>
-            <a href="#projects" className="btn">
-              View My Work
-            </a>
+      <section id="hero" className="hero portfolio-hero">
+        <div className="portfolio-shell">
+          <aside className="portfolio-sidebar" aria-label="Social navigation">
+            <div className="brand-mark">S</div>
+            <nav className="mini-nav" aria-label="Quick navigation">
+              <a href="#hero" aria-label="Home">
+                <span>⌂</span>
+              </a>
+              <a href="#projects" aria-label="Projects">
+                <span>◌</span>
+              </a>
+              <a href="#writing" aria-label="Writing">
+                <span>✎</span>
+              </a>
+              <a href="#contact" aria-label="Contact">
+                <span>✦</span>
+              </a>
+            </nav>
+          </aside>
+
+          <div className="feature-panel">
+            <div className="panel-copy">
+              <p className="eyebrow">Hello there 👋🏼!</p>
+              <h2>Welcome to my own little corner of the web 🌍.</h2>
+              <p className="tagline">
+                “Code that solves problems, one product at a time.”
+              </p>
+              <a href="#projects" className="btn">
+                View My Work
+              </a>
+            </div>
+          </div>
+
+          <div className="vertical-tags" aria-label="Skill highlights">
+            <span>Portfolio</span>
+            <span>Tech stack</span>
+            <span>Design</span>
+            <span>Code</span>
           </div>
         </div>
       </section>
