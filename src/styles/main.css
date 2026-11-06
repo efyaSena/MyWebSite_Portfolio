@@ -196,6 +196,14 @@ header .nav-links li a:hover {
   transition: transform 0.25s ease, background 0.25s ease;
 }
 
+.mini-nav a span {
+  color: #ffffff;
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1;
+  text-shadow: 0 0 6px rgba(215, 182, 242, 0.55);
+}
+
 .mini-nav a:hover {
   transform: translateY(-2px);
   background: rgba(192, 132, 252, 0.18);
@@ -289,8 +297,9 @@ header .nav-links li a:hover {
   transform: rotate(180deg);
   font-family: Georgia, 'Times New Roman', serif;
   font-size: 1.35rem;
-  color: rgba(255,255,255,0.9);
+  color: #ffffff;
   letter-spacing: 0.04em;
+  text-shadow: 0 0 6px rgba(215, 182, 242, 0.45);
 }
 
 @keyframes fadeUp {
@@ -2417,6 +2426,36 @@ body.light-mode .portfolio-shell {
   border-color: #e5d9ef;
   background: #fff;
   box-shadow: 0 18px 48px rgba(57, 34, 73, 0.14);
+}
+
+body.light-mode .portfolio-sidebar {
+  background: #f5effa;
+  border-right-color: #e5d9ef;
+}
+
+body.light-mode .mini-nav a {
+  color: #4a2864;
+  background: #fff;
+  border-color: #e5d9ef;
+}
+
+body.light-mode .mini-nav a span {
+  color: #4a2864;
+  text-shadow: none;
+}
+
+body.light-mode .mini-nav a:hover {
+  background: #eadcf5;
+}
+
+body.light-mode .vertical-tags {
+  background: #f5effa;
+  border-left-color: #e5d9ef;
+}
+
+body.light-mode .vertical-tags span {
+  color: #4a2864;
+  text-shadow: none;
 }
 
 body.light-mode .feature-panel {
